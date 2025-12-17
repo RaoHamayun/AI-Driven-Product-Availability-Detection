@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.env
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data / Uploads
+backend/data/uploads/
+*.mp4
+*.jpg
+
+# YOLO models (optional: if very large)
+backend/models/best.pt
